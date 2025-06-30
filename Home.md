@@ -1,4 +1,4 @@
-# Application: [RRate](../blob/master/apps/RRate)
+# Application: [RRate](../blob/master)
 See our [research website](https://bcchr.ca/dhil/our-research/past-projects/respiratory-rate-counter-rrate-app) for more information about this project, including links to download the app, our publications, information on the algorithm used, and the study data.
 
 RRate - an app for measuring and confirming respiratory rate. 
