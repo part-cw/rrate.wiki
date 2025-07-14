@@ -4,7 +4,7 @@ See our [research website](https://bcchr.ca/dhil/our-research/past-projects/resp
 RRate - an app for measuring and confirming respiratory rate. 
 
 ## Accessing the REDCap Settings
-This version of RRate ensures data security by keeping the REDCap settings password-protected. If you are using RRate as part of an ongoing research project, please contact the Institute for Global Health at [email] to receive the password. 
+This version of RRate ensures data security by keeping the REDCap settings password-protected. If you are using RRate as part of an ongoing research project, please contact the Institute for Global Health at part.cw@gmail.com to receive the password. 
 
 ## Uploading data to REDCap
 You will need a REDCap project with an instrument with exactly the following text fields:
