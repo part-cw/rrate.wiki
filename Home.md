@@ -59,3 +59,6 @@ Note that if you don't check repeatable events or instruments when your event or
 <img width="520" height="225" alt="Screenshot 2025-07-14 at 3 54 37 PM" src="https://github.com/user-attachments/assets/bbd71ac6-bc94-4f75-ba02-f74bd1c1af13" /> <br>
 <img width="520" height="225" alt="Screenshot 2025-07-14 at 3 53 53 PM" src="https://github.com/user-attachments/assets/97d73f77-52ed-411e-a07b-fc677b1afc9c" />
 
+## SMART on FHIR Integration 
+This version of RRate seeks to comply with the SMART on FHIR standards that currently define best practices in medical data exchange. This ensures that data from RRate is interoperable with different platforms. When sending data to an external app, RRate will log the measured respiratory rate as a Respiratory Rate Vital Signs Observation. This is a [published FHIR profile](https://www.hl7.org/fhir/resprate.html) with designated parameters. 
+
